@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import 'leaflet/dist/leaflet.css';
+@import 'react-big-calendar/lib/css/react-big-calendar.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    /* brand-600 #167A5A → 158 65% 28% */
+    --primary: 158 65% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 158 40% 94%;
+    --accent-foreground: 158 65% 22%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 158 65% 28%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 158 55% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 158 30% 18%;
+    --accent-foreground: 158 55% 65%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 158 55% 42%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; font-family: 'Inter', system-ui, sans-serif; }
+}
+
+/* ── react-big-calendar dark mode ──────────────────────────────────────────── */
+.dark .rbc-calendar                      { background-color: rgb(17 24 39); color: rgb(229 231 235); }
+.dark .rbc-header                        { background-color: rgb(31 41 55); border-color: rgb(55 65 81); color: rgb(209 213 219); padding: 6px 4px; }
+.dark .rbc-time-view,
+.dark .rbc-time-content,
+.dark .rbc-time-header,
+.dark .rbc-time-header-content          { border-color: rgb(55 65 81); }
+.dark .rbc-timeslot-group               { border-color: rgb(55 65 81); }
+.dark .rbc-time-slot                    { border-top-color: rgb(31 41 55); color: rgb(107 114 128); }
+.dark .rbc-label                        { color: rgb(107 114 128); font-size: 0.75rem; }
+.dark .rbc-today                        { background-color: rgba(22, 122, 90, 0.07); }
+.dark .rbc-current-time-indicator       { background-color: rgb(22 122 90); }
+.dark .rbc-day-slot .rbc-events-container { border-left-color: rgb(55 65 81); }
+.dark .rbc-slot-selection               { background-color: rgba(22, 122, 90, 0.2); border-color: rgb(22 122 90); }
+.dark .rbc-time-header-gutter           { background-color: rgb(17 24 39); border-color: rgb(55 65 81); }
+.dark .rbc-row-bg                       { background-color: rgb(17 24 39); }
+
+/* Tighten resource column header text */
+.rbc-header { font-size: 0.75rem; font-weight: 600; }
